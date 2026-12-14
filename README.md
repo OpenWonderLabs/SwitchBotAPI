@@ -105,7 +105,7 @@ This document describes a collection of SwitchBot API methods, examples, and bes
 
 > Note: This API is limited to personal uses.
 > It is prohibited for commercial uses or for large-scale applications. There is a daily call limit to all users to ensure resources are evenly distributed to each API user.
-> For commercial uses, please do consult SwitchBot via this [form](https://share.hsforms.com/1aDMLLwl_QmSazZr8i3Gakgbx01q).
+> For commercial uses, please do consult SwitchBot via this [form](https://ihqz5dyhwa.feishu.cn/share/base/form/shrcnC0Qz6a9Lh28hymbyh7k5KN?from=navigation&chunked=false).
 
 > 日本でご利用の皆さまへ:
 > 弊社はAPIインターフェイスを通じて、より柔軟でパーソナルな利用体験を提供できることを願っております。
