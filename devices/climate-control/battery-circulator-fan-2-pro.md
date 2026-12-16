@@ -42,6 +42,8 @@
 | Battery Circulator Fan 2 Pro  | command     | setNightLightMode | `off`, `0`, or `1`                           | `off`, turn off; `0`, bright; `1`, soft            |
 | Battery Circulator Fan 2 Pro  | command     | setWindMode       | `direct`, `natural`, `sleep`, or `hurricane` | set fan mode                                       |
 | Battery Circulator Fan 2 Pro  | command     | setWindSpeed      | `{1-100}`, e.g. `10`                         | set fan speed                                      |
+| Battery Circulator Fan 2 Pro  | command     | setOscillation    | `on` or `off`                                | set horizontal oscillation                         |
+| Battery Circulator Fan 2 Pro  | command     | setVerticalOscillation | `on` or `off`                           | set vertical oscillation                           |
 
 ---
 

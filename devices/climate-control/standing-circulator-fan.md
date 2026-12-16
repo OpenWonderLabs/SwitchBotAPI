@@ -43,6 +43,8 @@
 | Standing Fan | command     | setWindMode       | `direct`, `natural`, `sleep`, or `baby` | Set fan mode. `direct`: direct mode. `natural`: natural mode. `sleep`: sleep mode. `baby`: ultra quiet mode |
 | Standing Fan | command     | setWindSpeed      | `{1-100}` e.g. `10`                     | Set fan speed.1~100                                                                                         |
 | Standing Fan | command     | closeDelay        | `{1-36000}` e.g. `10`                   | Set fan close time                                                                                          |
+| Standing Fan | command     | setOscillation    | `on` or `off`                           | Set horizontal oscillation. `on`: turn on. `off`: turn off                                                  |
+| Standing Fan | command     | setVerticalOscillation | `on` or `off`                      | Set vertical oscillation. `on`: turn on. `off`: turn off                                                    |
 
 ---
 

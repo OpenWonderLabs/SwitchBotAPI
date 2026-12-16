@@ -43,6 +43,8 @@
 | Battery Circulator Fan | command     | setWindMode       | `direct`, `natural`, `sleep`, or `baby` | Set fan mode. `direct`: direct mode. `natural`: natural mode. `sleep`: sleep mode. `baby`: ultra quiet mode |
 | Battery Circulator Fan | command     | setWindSpeed      | `{1-100}` e.g. `10`                     | Set fan speed.1~100                                                                                         |
 | Battery Circulator Fan | command     | closeDelay        | `{1-36000}` e.g. `10`                   | Set fan close time                                                                                          |
+| Battery Circulator Fan | command     | setOscillation    | `on` or `off`                           | Set horizontal oscillation. `on`: turn on. `off`: turn off                                                  |
+| Battery Circulator Fan | command     | setVerticalOscillation | `on` or `off`                      | Set vertical oscillation. `on`: turn on. `off`: turn off                                                    |
 
 ---
 
